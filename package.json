@@ -1,11 +1,11 @@
 {
-  "name": "@outseta/admin-mcp-server",
+  "name": "@iflow-mcp/outseta_admin-mcp-server",
   "version": "0.0.6",
   "description": "Model Context Protocol (MCP) server for Outseta administration - enables AI assistants to manage your Outseta account through natural language",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "outseta-admin-mcp": "./build/index.js"
+    "iflow-mcp-outseta-admin-mcp-server": "./build/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
